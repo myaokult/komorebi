@@ -122,6 +122,50 @@ span img {
   animation-play-state: paused;
 }
 
+#sun-prints {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  justify-content: center;
+  align-items: center;
+}
+
+.update-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5em;
+  justify-content: center;
+}
+
+.update-header p {
+  font-family: "MS Gothic", sans-serif;
+  font-size: 0.75em;
+  color: var(--text-color);
+}
+
+.update-entry {
+  background-color: #fffdf9;
+  border: 1px solid #b7f0ec;
+  color: #7b6c51;
+  border-radius: 5px;
+  padding: 1em;
+  font-family: var(--font-family-mono);
+  font-size: 0.72em;
+  width: 30em;
+}
+
+.update-date {
+  font-size: 0.8em;
+  margin-bottom: 0.2em;
+  margin-top: 0;
+}
+
+.update-text {
+  margin-top: 0.2em;
+  margin-bottom: 0;
+}
+
 @keyframes scroll-notice {
   from {
     transform: translateX(100%);
