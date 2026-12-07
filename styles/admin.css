@@ -1,0 +1,94 @@
+.admin-content {
+  max-width: 45rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.admin-content h1,
+.admin-content h2 {
+  color: var(--primary-color);
+}
+
+#login-form,
+#update-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7em;
+  text-align: left;
+  margin: 1.5em auto;
+  max-width: 30rem;
+}
+
+#login-form input,
+#update-form input,
+#update-form textarea {
+  font: inherit;
+  font-size: 0.9em;
+  padding: 0.5em;
+  color: var(--text-color);
+  background-color: var(--paper-color);
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+}
+
+#update-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.admin-content button {
+  font-family: var(--font-family-code);
+  font-size: 1.2em;
+  color: var(--primary-color);
+  background-color: var(--highlight-color);
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  padding: 0.5em;
+  cursor: pointer;
+}
+
+.admin-content button:hover {
+  background-color: var(--accent-color);
+  color: var(--accent-color-text);
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.admin-update {
+  text-align: left;
+  padding: 0.8em;
+  margin: 0.8em 0;
+  background-color: #fffdf9;
+  border: 1px solid #b7f0ec;
+  color: #7b6c51;
+  border-radius: 5px;
+  font-family: var(--font-family-mono);
+  font-size: 0.8em;
+}
+
+.admin-update p {
+  margin: 0.3em 0;
+}
+
+.admin-update p:nth-child(1) {
+  font-size: 0.8em;
+  margin-bottom: 0.2em;
+  margin-top: 0;
+}
+
+.admin-update p:nth-child(2) {
+  margin-top: 0.2em;
+  margin-bottom: 0;
+}
+
+.admin-update button {
+  margin-top: 0.5em;
+}
+
+[hidden] {
+  display: none !important;
+}
