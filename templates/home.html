@@ -20,7 +20,6 @@
     </div>
     <ul class="nav-links">
       <li><a href="./home.html">home</a></li>
-      <li><a href="./sitemap.html">sitemap</a></li>
       <li><a href="./about.html">about me</a></li>
       <li><a href="./blogs.html">blogs</a></li>
       <li><a href="./stories.html">short stories</a></li>
@@ -76,7 +75,14 @@
       <div class="logs">
         <span><img src="../assets/cute-gifs/pairs-leafL.gif" alt="left leaf pair"> <h2>sun prints</h2> <img src="../assets/cute-gifs/pairs-leafR.gif" alt="right leaf pair"></span>
         <section class="content log-section" id="sun-prints">
-          <iframe class="log" src="https://myaokult.atabook.org" title="komorebi guestbook" frameborder="0"></iframe>
+          <div class="update-header">
+            <img src="../assets/cute-gifs/bongo.gif" alt="bongo cat">
+            <p>hmm... what did i do...</p>
+          </div>
+          
+          <div id="update-list" class="update-list">
+            <p>loading updates...</p>
+          </div>
         </section>
 
         
@@ -92,6 +98,10 @@
     <p><a href="./home.html">komorebi</a> © <a href="./about.html">myaokult</a></p>
     <p>2026 - forever!</p>
   </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="../scripts/supabase.js" defer></script>
+  <script src="../scripts/updates.js" defer></script>
 
 </body>
 </html>
