@@ -144,6 +144,12 @@ span img {
   color: var(--text-color);
 }
 
+.update-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+}
+
 .update-entry {
   background-color: #fffdf9;
   border: 1px solid #b7f0ec;
